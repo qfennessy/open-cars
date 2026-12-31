@@ -11,6 +11,7 @@ They are our own generic shapes, at ordinary sizes for their type. No maker's ca
 ## Where they are used
 
 - [Open Charlottesville](https://opencharlottesville.org), a walkable 3D Charlottesville, Virginia, for which they were first made. The pickup, the minivan and the open two-seater stand and drive on its streets.
+- [Open Belmont](https://openbelmontma.org), a walkable 3D Belmont, Massachusetts. It uses all fourteen, added in [pull request 30](https://github.com/qfennessy/openbelmont/pull/30).
 
 ## The cars
 
