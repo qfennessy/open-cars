@@ -8,6 +8,10 @@ Fourteen everyday cars for walkable 3D cities and other 3D worlds, free for anyo
 
 They are our own generic shapes, at ordinary sizes for their type. No maker's car was traced, and none has a maker's name or badge.
 
+## Where they are used
+
+- [Open Charlottesville](https://opencharlottesville.org), a walkable 3D Charlottesville, Virginia, for which they were first made. The pickup, the minivan and the open two-seater stand and drive on its streets.
+
 ## The cars
 
 Each picture shows the close-up file from the front and from behind.
@@ -145,7 +149,5 @@ scene.add(car);
 ## How they were made
 
 On 2026-12-31 in Blender 5.3.1 with [blender-vehicles](https://github.com/mcfletch/blender-vehicles/tree/729850699941bc641c798d1437df8554d34609e1) by Mike C. Fletcher, from side views that we drew ourselves from ordinary sizes. That project's scripts are GPL-3.0 and are not in this repository. Thank you to its author.
-
-The cars were first made for [Open Charlottesville](https://opencharlottesville.org).
 
 Made with Claude Code (model: Opus 5.6).
