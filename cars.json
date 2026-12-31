@@ -1,0 +1,232 @@
+{
+ "licence": "CC0-1.0",
+ "units": "metres",
+ "front": "-Z",
+ "up": "+Y",
+ "cars": [
+  {
+   "name": "city14",
+   "kind": "Tiny city car",
+   "style": 2014,
+   "length": 3.62,
+   "height": 1.51,
+   "wheelbase": 2.36,
+   "near": {
+    "triangles": 35912,
+    "bytes": 833352
+   },
+   "far": {
+    "triangles": 5448,
+    "bytes": 188984
+   }
+  },
+  {
+   "name": "hatch16",
+   "kind": "Compact hatchback",
+   "style": 2016,
+   "length": 4.24,
+   "height": 1.48,
+   "wheelbase": 2.62,
+   "near": {
+    "triangles": 21545,
+    "bytes": 546676
+   },
+   "far": {
+    "triangles": 5944,
+    "bytes": 205672
+   }
+  },
+  {
+   "name": "evhatch22",
+   "kind": "Tall electric hatchback",
+   "style": 2022,
+   "length": 4.41,
+   "height": 1.58,
+   "wheelbase": 2.76,
+   "near": {
+    "triangles": 21943,
+    "bytes": 543828
+   },
+   "far": {
+    "triangles": 6910,
+    "bytes": 215652
+   }
+  },
+  {
+   "name": "sedan98",
+   "kind": "Older four-door sedan",
+   "style": 1998,
+   "length": 4.76,
+   "height": 1.43,
+   "wheelbase": 2.7,
+   "near": {
+    "triangles": 26043,
+    "bytes": 634884
+   },
+   "far": {
+    "triangles": 4945,
+    "bytes": 179180
+   }
+  },
+  {
+   "name": "sedan18",
+   "kind": "Midsize sedan",
+   "style": 2018,
+   "length": 4.89,
+   "height": 1.45,
+   "wheelbase": 2.82,
+   "near": {
+    "triangles": 25283,
+    "bytes": 616236
+   },
+   "far": {
+    "triangles": 5800,
+    "bytes": 202060
+   }
+  },
+  {
+   "name": "wagon15",
+   "kind": "Station wagon",
+   "style": 2015,
+   "length": 4.82,
+   "height": 1.53,
+   "wheelbase": 2.76,
+   "near": {
+    "triangles": 37114,
+    "bytes": 820100
+   },
+   "far": {
+    "triangles": 6240,
+    "bytes": 215220
+   }
+  },
+  {
+   "name": "coupe19",
+   "kind": "Two-door sports coupe",
+   "style": 2019,
+   "length": 4.79,
+   "height": 1.37,
+   "wheelbase": 2.72,
+   "near": {
+    "triangles": 23956,
+    "bytes": 578992
+   },
+   "far": {
+    "triangles": 5335,
+    "bytes": 188228
+   }
+  },
+  {
+   "name": "roadster95",
+   "kind": "Small open two-seater",
+   "style": 1995,
+   "length": 3.97,
+   "height": 1.18,
+   "wheelbase": 2.27,
+   "near": {
+    "triangles": 25434,
+    "bytes": 642988
+   },
+   "far": {
+    "triangles": 4600,
+    "bytes": 160632
+   }
+  },
+  {
+   "name": "crossover21",
+   "kind": "Compact crossover",
+   "style": 2021,
+   "length": 4.65,
+   "height": 1.74,
+   "wheelbase": 2.69,
+   "near": {
+    "triangles": 38488,
+    "bytes": 859424
+   },
+   "far": {
+    "triangles": 7094,
+    "bytes": 241372
+   }
+  },
+  {
+   "name": "suv20",
+   "kind": "Large SUV",
+   "style": 2020,
+   "length": 5.22,
+   "height": 1.94,
+   "wheelbase": 3.07,
+   "near": {
+    "triangles": 33403,
+    "bytes": 762492
+   },
+   "far": {
+    "triangles": 6373,
+    "bytes": 215324
+   }
+  },
+  {
+   "name": "minivan22",
+   "kind": "Minivan",
+   "style": 2022,
+   "length": 5.12,
+   "height": 1.93,
+   "wheelbase": 3.06,
+   "near": {
+    "triangles": 29247,
+    "bytes": 717588
+   },
+   "far": {
+    "triangles": 7409,
+    "bytes": 230280
+   }
+  },
+  {
+   "name": "pickup94",
+   "kind": "Older two-door pickup",
+   "style": 1994,
+   "length": 5.15,
+   "height": 1.72,
+   "wheelbase": 3,
+   "near": {
+    "triangles": 22013,
+    "bytes": 548256
+   },
+   "far": {
+    "triangles": 4239,
+    "bytes": 153656
+   }
+  },
+  {
+   "name": "pickup22",
+   "kind": "Crew cab pickup",
+   "style": 2022,
+   "length": 5.52,
+   "height": 1.92,
+   "wheelbase": 3.35,
+   "near": {
+    "triangles": 29127,
+    "bytes": 737680
+   },
+   "far": {
+    "triangles": 5924,
+    "bytes": 201840
+   }
+  },
+  {
+   "name": "van19",
+   "kind": "Tall delivery van",
+   "style": 2019,
+   "length": 5.57,
+   "height": 2.53,
+   "wheelbase": 3.45,
+   "near": {
+    "triangles": 28549,
+    "bytes": 564664
+   },
+   "far": {
+    "triangles": 4671,
+    "bytes": 165288
+   }
+  }
+ ]
+}
