@@ -6,9 +6,97 @@ Fourteen everyday cars for walkable 3D cities and other 3D worlds, free for anyo
 
 ![The fourteen cars from the front](pictures/front.jpg)
 
-![The same cars from behind](pictures/back.jpg)
-
 They are our own generic shapes, at ordinary sizes for their type. No maker's car was traced, and none has a maker's name or badge.
+
+## The cars
+
+Each picture shows the close-up file from the front and from behind.
+
+### Tiny city car
+
+`city14`, 3.62 m long, in the style of 2014. Files: [near](cars/city14.glb), [far](cars/city14.far.glb).
+
+![Tiny city car, front and back](pictures/city14.jpg)
+
+### Compact hatchback
+
+`hatch16`, 4.24 m long, in the style of 2016. Files: [near](cars/hatch16.glb), [far](cars/hatch16.far.glb).
+
+![Compact hatchback, front and back](pictures/hatch16.jpg)
+
+### Tall electric hatchback
+
+`evhatch22`, 4.41 m long, in the style of 2022. Files: [near](cars/evhatch22.glb), [far](cars/evhatch22.far.glb).
+
+![Tall electric hatchback, front and back](pictures/evhatch22.jpg)
+
+### Older four-door sedan
+
+`sedan98`, 4.76 m long, in the style of 1998. Files: [near](cars/sedan98.glb), [far](cars/sedan98.far.glb).
+
+![Older four-door sedan, front and back](pictures/sedan98.jpg)
+
+### Midsize sedan
+
+`sedan18`, 4.89 m long, in the style of 2018. Files: [near](cars/sedan18.glb), [far](cars/sedan18.far.glb).
+
+![Midsize sedan, front and back](pictures/sedan18.jpg)
+
+### Station wagon
+
+`wagon15`, 4.82 m long, in the style of 2015. Files: [near](cars/wagon15.glb), [far](cars/wagon15.far.glb).
+
+![Station wagon, front and back](pictures/wagon15.jpg)
+
+### Two-door sports coupe
+
+`coupe19`, 4.79 m long, in the style of 2019. Files: [near](cars/coupe19.glb), [far](cars/coupe19.far.glb).
+
+![Two-door sports coupe, front and back](pictures/coupe19.jpg)
+
+### Small open two-seater
+
+`roadster95`, 3.97 m long, in the style of 1995. Files: [near](cars/roadster95.glb), [far](cars/roadster95.far.glb).
+
+![Small open two-seater, front and back](pictures/roadster95.jpg)
+
+### Compact crossover
+
+`crossover21`, 4.65 m long, in the style of 2021. Files: [near](cars/crossover21.glb), [far](cars/crossover21.far.glb).
+
+![Compact crossover, front and back](pictures/crossover21.jpg)
+
+### Large SUV
+
+`suv20`, 5.22 m long, in the style of 2020. Files: [near](cars/suv20.glb), [far](cars/suv20.far.glb).
+
+![Large SUV, front and back](pictures/suv20.jpg)
+
+### Minivan
+
+`minivan22`, 5.12 m long, in the style of 2022. Files: [near](cars/minivan22.glb), [far](cars/minivan22.far.glb).
+
+![Minivan, front and back](pictures/minivan22.jpg)
+
+### Older two-door pickup
+
+`pickup94`, 5.15 m long, in the style of 1994. Files: [near](cars/pickup94.glb), [far](cars/pickup94.far.glb).
+
+![Older two-door pickup, front and back](pictures/pickup94.jpg)
+
+### Crew cab pickup
+
+`pickup22`, 5.52 m long, in the style of 2022. Files: [near](cars/pickup22.glb), [far](cars/pickup22.far.glb).
+
+![Crew cab pickup, front and back](pictures/pickup22.jpg)
+
+### Tall delivery van
+
+`van19`, 5.57 m long, in the style of 2019. Files: [near](cars/van19.glb), [far](cars/van19.far.glb).
+
+![Tall delivery van, front and back](pictures/van19.jpg)
+
+## Sizes
 
 | File | Kind | Style of | Length | Height | Wheelbase | Triangles near | Triangles far |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -27,7 +115,7 @@ They are our own generic shapes, at ordinary sizes for their type. No maker's ca
 | `pickup22` | Crew cab pickup | 2022 | 5.52 m | 1.92 m | 3.35 m | 29,127 | 5,924 |
 | `van19` | Tall delivery van | 2019 | 5.57 m | 2.53 m | 3.45 m | 28,549 | 4,671 |
 
-The same list is in [`cars.json`](cars.json) for programs. The order in the pictures is the order of the table.
+The same list is in [`cars.json`](cars.json) for programs. The order in the picture at the top is the order of the table.
 
 ## Use
 
